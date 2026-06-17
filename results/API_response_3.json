@@ -1,0 +1,36 @@
+input :
+
+{
+  "city_tier": "Tier 3",
+  "age_group": "45+",
+  "acquisition_channel": "Organic",
+  "loyalty_tier": "Regular Customer",
+  "Account_Age_Status": 1,
+  "manual_priority_bucket": "low",
+  "sessions_30d": 0,
+  "product_views_30d": 1,
+  "cart_adds_30d": 0,
+  "wishlist_adds_30d": 0,
+  "abandoned_carts_30d": 8,
+  "email_opens_30d": 0,
+  "campaign_clicks_30d": 0,
+  "last_visit_days_ago": 60,
+  "most_preferred_category": "Fragrance",
+  "gross_amount_last_7_months": 300,
+  "previous_7_months_total_orders": 1,
+  "Return_Rate_7_months": ">50%",
+  "Customer_rating_7_months": "unsatisfied Customer",
+  "Discount_7_Months": "0%",
+  "ticket_count_90d": 8,
+  "avg_ticket_resolution_hrs_last_90d": 80,
+  "distress_flag": "No Ticket Raised",
+  "Recency": 60
+}
+
+output 
+
+{
+  "churn_probability": 0.9247886974033449,
+  "predicted_class": 1,
+  "risk": "High risk customer"
+}

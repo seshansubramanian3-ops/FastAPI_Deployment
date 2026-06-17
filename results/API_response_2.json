@@ -1,0 +1,35 @@
+input 
+
+{
+  "city_tier": "Tier 1",
+  "age_group": "25-34",
+  "acquisition_channel": "Referral",
+  "loyalty_tier": "Platinum",
+  "Account_Age_Status": 0,
+  "manual_priority_bucket": "high",
+  "sessions_30d": 25,
+  "product_views_30d": 50,
+  "cart_adds_30d": 15,
+  "wishlist_adds_30d": 10,
+  "abandoned_carts_30d": 0,
+  "email_opens_30d": 20,
+  "campaign_clicks_30d": 10,
+  "last_visit_days_ago": 1,
+  "most_preferred_category": "Skin Care",
+  "gross_amount_last_7_months": 15000,
+  "previous_7_months_total_orders": 20,
+  "Return_Rate_7_months": "0%",
+  "Customer_rating_7_months": "satisfied customer",
+  "Discount_7_Months": ">50%",
+  "ticket_count_90d": 0,
+  "avg_ticket_resolution_hrs_last_90d": 0,
+  "distress_flag": "Positive experience",
+  "Recency": 1
+}
+
+output 
+{
+  "churn_probability": 0.03006903770851464,
+  "predicted_class": 0,
+  "risk": "low Risk customer"
+}
